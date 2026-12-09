@@ -112,6 +112,7 @@ let
       util-linux
       findutils
       kmod
+      diffutils
     ]
     ++ cfg.extraDependencies;
   preVM = ''
